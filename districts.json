@@ -1,0 +1,249 @@
+{
+  "01": {
+    "name": "Greater Green Bay",
+    "state": "WI",
+    "phone": "+19204322600",
+    "enabled": true,
+    "cities": [
+      "Green Bay", "De Pere", "Howard", "Suamico",
+      "Ashwaubenon", "Allouez", "Bellevue", "Pulaski",
+      "Hobart"
+    ]
+  },
+  "02": {
+    "name": "Fox Valley",
+    "state": "WI",
+    "phone": "+19203899019",
+    "enabled": false,
+    "cities": [
+      "Appleton", "Oshkosh", "Neenah", "Menasha",
+      "Kaukauna", "Kimberly", "Little Chute",
+      "Combined Locks", "Freedom", "Greenville",
+      "Hortonville", "New London", "Seymour",
+      "Wrightstown", "Chilton", "Brillion",
+      "Sherwood", "Stockbridge", "Omro",
+      "Winneconne", "Winchester", "Clintonville",
+      "Bonduel", "Weyauwega", "Navarino"
+    ]
+  },
+  "03": {
+    "name": "Southern Wood County",
+    "state": "WI",
+    "phone": "+17152295444",
+    "enabled": false,
+    "cities": [
+      "Wisconsin Rapids", "Port Edwards", "Nekoosa"
+    ]
+  },
+  "04": {
+    "name": "Central Wisconsin",
+    "state": "WI",
+    "phone": "+18882926677",
+    "enabled": false,
+    "cities": [
+      "Stevens Point", "Plover", "Waupaca",
+      "Iola", "Amherst"
+    ]
+  },
+  "05": {
+    "name": "Western Wisconsin",
+    "state": "WI",
+    "phone": "+17158355543",
+    "enabled": false,
+    "cities": [
+      "Eau Claire", "Menomonie", "Durand",
+      "Mondovi", "Plum City", "Bay City"
+    ]
+  },
+  "06": {
+    "name": "Chippewa Valley",
+    "state": "WI",
+    "phone": null,
+    "enabled": false,
+    "cities": [
+      "Chippewa Falls", "Cadott", "Cornell", "Stanley"
+    ]
+  },
+  "07": {
+    "name": "Marshfield and surrounding areas",
+    "state": "WI",
+    "phone": "+17153175060",
+    "enabled": true,
+    "cities": [
+      "Marshfield", "Medford", "Neillsville",
+      "Colby", "Abbotsford"
+    ]
+  },
+  "08": {
+    "name": "Greater Wausau",
+    "state": "WI",
+    "phone": "+17155030880",
+    "enabled": false,
+    "cities": [
+      "Wausau", "Weston", "Schofield",
+      "Rothschild", "Mosinee", "Merrill"
+    ]
+  },
+  "09": {
+    "name": "Marinette and Oconto",
+    "state": "WI",
+    "phone": null,
+    "enabled": false,
+    "cities": [
+      "Marinette", "Oconto", "Crivitz",
+      "Peshtigo", "Wausaukee"
+    ],
+    "additionalLocations": [
+      {
+        "state": "MI",
+        "cities": ["Menominee"]
+      }
+    ]
+  },
+  "10": {
+    "name": "Northwoods Wisconsin",
+    "state": "WI",
+    "phone": "+17153604637",
+    "enabled": false,
+    "cities": [
+      "Rhinelander", "Minocqua", "Woodruff",
+      "Eagle River", "Tomahawk", "Antigo",
+      "Three Lakes"
+    ]
+  },
+  "11": {
+    "name": "Price County",
+    "state": "WI",
+    "phone": null,
+    "enabled": false,
+    "cities": [
+      "Phillips", "Park Falls", "Fifield", "Rib Lake"
+    ]
+  },
+  "12": {
+    "name": "Hayward and surrounding areas",
+    "state": "WI",
+    "phone": null,
+    "enabled": false,
+    "cities": [
+      "Hayward", "Cable", "Birchwood",
+      "Ladysmith", "Minong"
+    ]
+  },
+  "13": {
+    "name": "Lake Superior Wisconsin",
+    "state": "WI",
+    "phone": "+17156824460",
+    "enabled": false,
+    "cities": [
+      "Ashland", "Bayfield", "Washburn", "Iron River"
+    ]
+  },
+  "14": {
+    "name": "Western Wisconsin Border",
+    "state": "WI",
+    "phone": null,
+    "enabled": false,
+    "cities": [
+      "Hudson", "New Richmond", "Baldwin",
+      "Amery", "Osceola"
+    ]
+  },
+  "15": {
+    "name": "Gogebic County",
+    "state": "MI",
+    "phone": null,
+    "enabled": false,
+    "cities": [
+      "Ironwood", "Bessemer", "Wakefield", "Watersmeet"
+    ]
+  },
+  "16": {
+    "name": "Ontonagon and Baraga",
+    "state": "MI",
+    "phone": null,
+    "enabled": false,
+    "cities": [
+      "Ontonagon", "Baraga", "L'Anse", "Bergland"
+    ]
+  },
+  "17": {
+    "name": "Iron Mountain and Iron River",
+    "state": "MI",
+    "phone": "+19067740900",
+    "enabled": false,
+    "cities": [
+      "Iron Mountain", "Kingsford", "Iron River",
+      "Crystal Falls", "Norway"
+    ]
+  },
+  "18": {
+    "name": "Marquette County",
+    "state": "MI",
+    "phone": "+19062913334",
+    "enabled": false,
+    "cities": [
+      "Marquette", "Ishpeming", "Negaunee", "Gwinn"
+    ]
+  },
+  "19": {
+    "name": "Delta and Alger Counties",
+    "state": "MI",
+    "phone": null,
+    "enabled": false,
+    "cities": [
+      "Escanaba", "Gladstone", "Rapid River", "Munising"
+    ]
+  },
+  "20": {
+    "name": "Eastern Central Upper Peninsula",
+    "state": "MI",
+    "phone": "+18006782203",
+    "enabled": false,
+    "cities": [
+      "Manistique", "Newberry", "McMillan", "Germfask"
+    ]
+  },
+  "21": {
+    "name": "Copper Country",
+    "state": "MI",
+    "phone": "+19064827778",
+    "enabled": false,
+    "cities": [
+      "Houghton", "Hancock", "Calumet",
+      "Laurium", "Copper Harbor"
+    ]
+  },
+  "22": {
+    "name": "Door and Kewaunee Counties",
+    "state": "WI",
+    "phone": "+18557460901",
+    "enabled": false,
+    "cities": [
+      "Sturgeon Bay", "Kewaunee", "Algoma",
+      "Luxemburg", "Sister Bay", "Fish Creek",
+      "Egg Harbor", "Ephraim", "Baileys Harbor",
+      "Washington Island"
+    ]
+  },
+  "23": {
+    "name": "Northwestern Wisconsin",
+    "state": "WI",
+    "phone": "+17159318262",
+    "enabled": false,
+    "cities": [
+      "Spooner", "Siren", "Webster", "Grantsburg",
+      "Rice Lake", "Barron", "Cameron", "Chetek",
+      "Cumberland", "Danbury", "Frederic",
+      "Hertel", "Mikana", "Sarona", "Shell Lake",
+      "Turtle Lake"
+    ]
+  },
+  "24": {
+    "name": "Barron and Rusk County Region",
+    "state": "WI",
+    "phone": null,
+    "enabled": false,
+    "cities": []
+  }
+}
