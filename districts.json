@@ -8,7 +8,23 @@
       "Green Bay", "De Pere", "Howard", "Suamico",
       "Ashwaubenon", "Allouez", "Bellevue", "Pulaski",
       "Hobart"
-    ]
+    ],
+    "zipCodes": [
+      "54115", "54155", "54173",
+      "54301", "54302", "54303", "54304",
+      "54311", "54313", "54344"
+    ],
+    "cityZipCodes": {
+      "Green Bay": ["54301", "54302", "54303", "54304", "54311", "54313", "54344"],
+      "De Pere": ["54115"],
+      "Howard": ["54303", "54313"],
+      "Suamico": ["54173", "54313"],
+      "Ashwaubenon": ["54304", "54313"],
+      "Allouez": ["54301"],
+      "Bellevue": ["54302", "54311"],
+      "Pulaski": ["54162"],
+      "Hobart": ["54115", "54155", "54313"]
+    }
   },
   "02": {
     "name": "Fox Valley",
@@ -24,7 +40,43 @@
       "Sherwood", "Stockbridge", "Omro",
       "Winneconne", "Winchester", "Clintonville",
       "Bonduel", "Weyauwega", "Navarino"
-    ]
+    ],
+    "zipCodes": [
+      "54107", "54110", "54113", "54130",
+      "54136", "54140", "54165", "54169",
+      "54180", "54901", "54902", "54904",
+      "54911", "54913", "54914", "54915",
+      "54929", "54931", "54942", "54944",
+      "54947", "54952", "54956", "54961",
+      "54963", "54985", "54986", "54983"
+    ],
+    "cityZipCodes": {
+      "Appleton": ["54911", "54913", "54914", "54915"],
+      "Oshkosh": ["54901", "54902", "54904"],
+      "Neenah": ["54956"],
+      "Menasha": ["54952"],
+      "Kaukauna": ["54130"],
+      "Kimberly": ["54136"],
+      "Little Chute": ["54140"],
+      "Combined Locks": ["54113"],
+      "Freedom": ["54130"],
+      "Greenville": ["54942"],
+      "Hortonville": ["54944"],
+      "New London": ["54961"],
+      "Seymour": ["54165"],
+      "Wrightstown": ["54180"],
+      "Chilton": ["53014"],
+      "Brillion": ["54110"],
+      "Sherwood": ["54169"],
+      "Stockbridge": ["53088"],
+      "Omro": ["54963"],
+      "Winneconne": ["54986"],
+      "Winchester": ["54947", "54904"],
+      "Clintonville": ["54929"],
+      "Bonduel": ["54107"],
+      "Weyauwega": ["54983"],
+      "Navarino": ["54107"]
+    }
   },
   "03": {
     "name": "Southern Wood County",
@@ -33,7 +85,13 @@
     "enabled": false,
     "cities": [
       "Wisconsin Rapids", "Port Edwards", "Nekoosa"
-    ]
+    ],
+    "zipCodes": ["54457", "54469", "54494", "54495"],
+    "cityZipCodes": {
+      "Wisconsin Rapids": ["54494", "54495"],
+      "Port Edwards": ["54469"],
+      "Nekoosa": ["54457"]
+    }
   },
   "04": {
     "name": "Central Wisconsin",
@@ -43,7 +101,18 @@
     "cities": [
       "Stevens Point", "Plover", "Waupaca",
       "Iola", "Amherst"
-    ]
+    ],
+    "zipCodes": [
+      "54406", "54467", "54481", "54482",
+      "54945", "54981"
+    ],
+    "cityZipCodes": {
+      "Stevens Point": ["54481", "54482"],
+      "Plover": ["54467"],
+      "Waupaca": ["54981"],
+      "Iola": ["54945"],
+      "Amherst": ["54406"]
+    }
   },
   "05": {
     "name": "Western Wisconsin",
@@ -53,7 +122,19 @@
     "cities": [
       "Eau Claire", "Menomonie", "Durand",
       "Mondovi", "Plum City", "Bay City"
-    ]
+    ],
+    "zipCodes": [
+      "54701", "54703", "54723", "54736",
+      "54751", "54755", "54761"
+    ],
+    "cityZipCodes": {
+      "Eau Claire": ["54701", "54703"],
+      "Menomonie": ["54751"],
+      "Durand": ["54736"],
+      "Mondovi": ["54755"],
+      "Plum City": ["54761"],
+      "Bay City": ["54723"]
+    }
   },
   "06": {
     "name": "Chippewa Valley",
@@ -62,7 +143,14 @@
     "enabled": false,
     "cities": [
       "Chippewa Falls", "Cadott", "Cornell", "Stanley"
-    ]
+    ],
+    "zipCodes": ["54727", "54729", "54732", "54768"],
+    "cityZipCodes": {
+      "Chippewa Falls": ["54729"],
+      "Cadott": ["54727"],
+      "Cornell": ["54732"],
+      "Stanley": ["54768"]
+    }
   },
   "07": {
     "name": "Marshfield and surrounding areas",
@@ -72,7 +160,17 @@
     "cities": [
       "Marshfield", "Medford", "Neillsville",
       "Colby", "Abbotsford"
-    ]
+    ],
+    "zipCodes": [
+      "54405", "54421", "54449", "54451", "54456"
+    ],
+    "cityZipCodes": {
+      "Marshfield": ["54449"],
+      "Medford": ["54451"],
+      "Neillsville": ["54456"],
+      "Colby": ["54421"],
+      "Abbotsford": ["54405"]
+    }
   },
   "08": {
     "name": "Greater Wausau",
@@ -82,7 +180,19 @@
     "cities": [
       "Wausau", "Weston", "Schofield",
       "Rothschild", "Mosinee", "Merrill"
-    ]
+    ],
+    "zipCodes": [
+      "54401", "54403", "54452",
+      "54455", "54474", "54476"
+    ],
+    "cityZipCodes": {
+      "Wausau": ["54401", "54403"],
+      "Weston": ["54476"],
+      "Schofield": ["54476"],
+      "Rothschild": ["54474"],
+      "Mosinee": ["54455"],
+      "Merrill": ["54452"]
+    }
   },
   "09": {
     "name": "Marinette and Oconto",
@@ -93,10 +203,25 @@
       "Marinette", "Oconto", "Crivitz",
       "Peshtigo", "Wausaukee"
     ],
+    "zipCodes": [
+      "54114", "54143", "54153",
+      "54157", "54177", "49858"
+    ],
+    "cityZipCodes": {
+      "Marinette": ["54143"],
+      "Oconto": ["54153"],
+      "Crivitz": ["54114"],
+      "Peshtigo": ["54157"],
+      "Wausaukee": ["54177"]
+    },
     "additionalLocations": [
       {
         "state": "MI",
-        "cities": ["Menominee"]
+        "cities": ["Menominee"],
+        "zipCodes": ["49858"],
+        "cityZipCodes": {
+          "Menominee": ["49858"]
+        }
       }
     ]
   },
@@ -109,7 +234,20 @@
       "Rhinelander", "Minocqua", "Woodruff",
       "Eagle River", "Tomahawk", "Antigo",
       "Three Lakes"
-    ]
+    ],
+    "zipCodes": [
+      "54409", "54487", "54501", "54521",
+      "54548", "54562", "54568"
+    ],
+    "cityZipCodes": {
+      "Rhinelander": ["54501"],
+      "Minocqua": ["54548"],
+      "Woodruff": ["54568"],
+      "Eagle River": ["54521"],
+      "Tomahawk": ["54487"],
+      "Antigo": ["54409"],
+      "Three Lakes": ["54562"]
+    }
   },
   "11": {
     "name": "Price County",
@@ -118,7 +256,14 @@
     "enabled": false,
     "cities": [
       "Phillips", "Park Falls", "Fifield", "Rib Lake"
-    ]
+    ],
+    "zipCodes": ["54470", "54524", "54552", "54555"],
+    "cityZipCodes": {
+      "Phillips": ["54555"],
+      "Park Falls": ["54552"],
+      "Fifield": ["54524"],
+      "Rib Lake": ["54470"]
+    }
   },
   "12": {
     "name": "Hayward and surrounding areas",
@@ -128,7 +273,17 @@
     "cities": [
       "Hayward", "Cable", "Birchwood",
       "Ladysmith", "Minong"
-    ]
+    ],
+    "zipCodes": [
+      "54817", "54821", "54843", "54848", "54859"
+    ],
+    "cityZipCodes": {
+      "Hayward": ["54843"],
+      "Cable": ["54821"],
+      "Birchwood": ["54817"],
+      "Ladysmith": ["54848"],
+      "Minong": ["54859"]
+    }
   },
   "13": {
     "name": "Lake Superior Wisconsin",
@@ -137,7 +292,14 @@
     "enabled": false,
     "cities": [
       "Ashland", "Bayfield", "Washburn", "Iron River"
-    ]
+    ],
+    "zipCodes": ["54806", "54814", "54847", "54891"],
+    "cityZipCodes": {
+      "Ashland": ["54806"],
+      "Bayfield": ["54814"],
+      "Washburn": ["54891"],
+      "Iron River": ["54847"]
+    }
   },
   "14": {
     "name": "Western Wisconsin Border",
@@ -147,7 +309,17 @@
     "cities": [
       "Hudson", "New Richmond", "Baldwin",
       "Amery", "Osceola"
-    ]
+    ],
+    "zipCodes": [
+      "54001", "54002", "54016", "54017", "54020"
+    ],
+    "cityZipCodes": {
+      "Hudson": ["54016"],
+      "New Richmond": ["54017"],
+      "Baldwin": ["54002"],
+      "Amery": ["54001"],
+      "Osceola": ["54020"]
+    }
   },
   "15": {
     "name": "Gogebic County",
@@ -156,7 +328,14 @@
     "enabled": false,
     "cities": [
       "Ironwood", "Bessemer", "Wakefield", "Watersmeet"
-    ]
+    ],
+    "zipCodes": ["49911", "49938", "49968", "49969"],
+    "cityZipCodes": {
+      "Ironwood": ["49938"],
+      "Bessemer": ["49911"],
+      "Wakefield": ["49968"],
+      "Watersmeet": ["49969"]
+    }
   },
   "16": {
     "name": "Ontonagon and Baraga",
@@ -165,7 +344,14 @@
     "enabled": false,
     "cities": [
       "Ontonagon", "Baraga", "L'Anse", "Bergland"
-    ]
+    ],
+    "zipCodes": ["49908", "49910", "49946", "49953"],
+    "cityZipCodes": {
+      "Ontonagon": ["49953"],
+      "Baraga": ["49908"],
+      "L'Anse": ["49946"],
+      "Bergland": ["49910"]
+    }
   },
   "17": {
     "name": "Iron Mountain and Iron River",
@@ -175,7 +361,17 @@
     "cities": [
       "Iron Mountain", "Kingsford", "Iron River",
       "Crystal Falls", "Norway"
-    ]
+    ],
+    "zipCodes": [
+      "49801", "49802", "49815", "49870", "49935"
+    ],
+    "cityZipCodes": {
+      "Iron Mountain": ["49801"],
+      "Kingsford": ["49802"],
+      "Iron River": ["49935"],
+      "Crystal Falls": ["49920"],
+      "Norway": ["49870"]
+    }
   },
   "18": {
     "name": "Marquette County",
@@ -184,7 +380,14 @@
     "enabled": false,
     "cities": [
       "Marquette", "Ishpeming", "Negaunee", "Gwinn"
-    ]
+    ],
+    "zipCodes": ["49841", "49849", "49855", "49866"],
+    "cityZipCodes": {
+      "Marquette": ["49855"],
+      "Ishpeming": ["49849"],
+      "Negaunee": ["49866"],
+      "Gwinn": ["49841"]
+    }
   },
   "19": {
     "name": "Delta and Alger Counties",
@@ -193,7 +396,14 @@
     "enabled": false,
     "cities": [
       "Escanaba", "Gladstone", "Rapid River", "Munising"
-    ]
+    ],
+    "zipCodes": ["49829", "49837", "49862", "49878"],
+    "cityZipCodes": {
+      "Escanaba": ["49829"],
+      "Gladstone": ["49837"],
+      "Rapid River": ["49878"],
+      "Munising": ["49862"]
+    }
   },
   "20": {
     "name": "Eastern Central Upper Peninsula",
@@ -202,7 +412,14 @@
     "enabled": false,
     "cities": [
       "Manistique", "Newberry", "McMillan", "Germfask"
-    ]
+    ],
+    "zipCodes": ["49836", "49854", "49853", "49868"],
+    "cityZipCodes": {
+      "Manistique": ["49854"],
+      "Newberry": ["49868"],
+      "McMillan": ["49853"],
+      "Germfask": ["49836"]
+    }
   },
   "21": {
     "name": "Copper Country",
@@ -212,7 +429,15 @@
     "cities": [
       "Houghton", "Hancock", "Calumet",
       "Laurium", "Copper Harbor"
-    ]
+    ],
+    "zipCodes": ["49913", "49918", "49930", "49931"],
+    "cityZipCodes": {
+      "Houghton": ["49931"],
+      "Hancock": ["49930"],
+      "Calumet": ["49913"],
+      "Laurium": ["49913"],
+      "Copper Harbor": ["49918"]
+    }
   },
   "22": {
     "name": "Door and Kewaunee Counties",
@@ -224,7 +449,24 @@
       "Luxemburg", "Sister Bay", "Fish Creek",
       "Egg Harbor", "Ephraim", "Baileys Harbor",
       "Washington Island"
-    ]
+    ],
+    "zipCodes": [
+      "54201", "54202", "54209", "54211",
+      "54212", "54216", "54217", "54234",
+      "54235", "54246"
+    ],
+    "cityZipCodes": {
+      "Sturgeon Bay": ["54235"],
+      "Kewaunee": ["54216"],
+      "Algoma": ["54201"],
+      "Luxemburg": ["54217"],
+      "Sister Bay": ["54234"],
+      "Fish Creek": ["54212"],
+      "Egg Harbor": ["54209"],
+      "Ephraim": ["54211"],
+      "Baileys Harbor": ["54202"],
+      "Washington Island": ["54246"]
+    }
   },
   "23": {
     "name": "Northwestern Wisconsin",
@@ -237,13 +479,39 @@
       "Cumberland", "Danbury", "Frederic",
       "Hertel", "Mikana", "Sarona", "Shell Lake",
       "Turtle Lake"
-    ]
+    ],
+    "zipCodes": [
+      "54812", "54822", "54826", "54829",
+      "54830", "54837", "54840", "54845",
+      "54857", "54868", "54870", "54871",
+      "54872", "54801", "54889", "54893"
+    ],
+    "cityZipCodes": {
+      "Spooner": ["54801"],
+      "Siren": ["54872"],
+      "Webster": ["54893"],
+      "Grantsburg": ["54840"],
+      "Rice Lake": ["54868"],
+      "Barron": ["54812"],
+      "Cameron": ["54822"],
+      "Chetek": ["54728"],
+      "Cumberland": ["54829"],
+      "Danbury": ["54830"],
+      "Frederic": ["54837"],
+      "Hertel": ["54845"],
+      "Mikana": ["54857"],
+      "Sarona": ["54870"],
+      "Shell Lake": ["54871"],
+      "Turtle Lake": ["54889"]
+    }
   },
   "24": {
     "name": "Barron and Rusk County Region",
     "state": "WI",
     "phone": null,
     "enabled": false,
-    "cities": []
+    "cities": [],
+    "zipCodes": [],
+    "cityZipCodes": {}
   }
 }
